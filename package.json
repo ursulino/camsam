@@ -1,0 +1,16 @@
+{
+  "name": "camsam",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "ui5 serve -o /index.html"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@openui5/sap.m": "^1.120.0",
+    "@openui5/sap.ui.core": "^1.139.0",
+    "@openui5/themelib_sap_fiori_3": "^1.139.0"
+  }
+}
