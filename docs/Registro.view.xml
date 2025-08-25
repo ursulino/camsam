@@ -1,0 +1,46 @@
+<mvc:View
+    controllerName="demo.controller.Registro"
+    xmlns="sap.m"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true">
+
+    <Page title="Registro CAMSAM">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                
+                <Input placeholder="Nombre" value="{/nombre}" />
+                <Input placeholder="Correo principal" type="Email" value="{/correo}" />
+                <Input placeholder="Teléfono 1" type="Tel" value="{/telefono1}" />
+                <Input placeholder="Teléfono 2" type="Tel" value="{/telefono2}" />
+                <Input placeholder="Correo alterno 1" type="Email" value="{/correo1}" />
+                <Input placeholder="Correo alterno 2" type="Email" value="{/correo2}" />
+                <Input placeholder="Número de miembro CAMSAM" value="{/num_miembro}" />
+
+                <Select selectedKey="{/discapacidad}">
+                    <items>
+                        <core:Item key="no" text="No" />
+                        <core:Item key="si" text="Sí" />
+                    </items>
+                </Select>
+
+                <Select selectedKey="{/sociedad}">
+                    <items>
+                        <core:Item key="no" text="No" />
+                        <core:Item key="si" text="Sí" />
+                    </items>
+                </Select>
+
+                <Title text="Subir documentos (PDF)" level="H3"/>
+
+                <FileUploader id="uploaderConstancia" name="constancia" fileType="pdf" placeholder="Constancia de Situación Fiscal"/>
+                <FileUploader id="uploaderCedula" name="cedula" fileType="pdf" placeholder="Cédula Profesional"/>
+                <FileUploader id="uploaderTitulo" name="titulo" fileType="pdf" placeholder="Título Profesional"/>
+                <FileUploader id="uploaderCurp" name="curp" fileType="pdf" placeholder="CURP"/>
+                <FileUploader id="uploaderSeguro" name="seguro" fileType="pdf" placeholder="Seguro Médico"/>
+                <FileUploader id="uploaderDomicilio" name="domicilio" fileType="pdf" placeholder="Comprobante de Domicilio"/>
+
+                <Button text="Enviar Registro" press="onSubmit" type="Emphasized"/>
+            </VBox>
+        </content>
+    </Page>
+</mvc:View>

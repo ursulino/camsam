@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro CAMSAM</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    label { display: block; margin-top: 10px; font-weight: bold; }
+    input, select { width: 100%; padding: 6px; margin-top: 5px; }
+    .file-input { margin-bottom: 10px; }
+    button { margin-top: 20px; padding: 10px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Formulario de Registro CAMSAM</h1>
+  <form id="registroForm" enctype="multipart/form-data">
+    <label>Nombre</label>
+    <input type="text" name="nombre" required>
+
+    <label>Correo principal</label>
+    <input type="email" name="correo" required>
+
+    <label>Teléfono 1</label>
+    <input type="tel" name="telefono1">
+
+    <label>Teléfono 2</label>
+    <input type="tel" name="telefono2">
+
+    <label>Correo alterno 1</label>
+    <input type="email" name="correo1">
+
+    <label>Correo alterno 2</label>
+    <input type="email" name="correo2">
+
+    <label>Número de miembro CAMSAM</label>
+    <input type="text" name="num_miembro" required>
+
+    <label>¿Cuenta con alguna discapacidad?</label>
+    <select name="discapacidad">
+      <option value="no">No</option>
+      <option value="si">Sí</option>
+    </select>
+
+    <label>¿Pertenece a alguna sociedad de especialistas?</label>
+    <select name="sociedad">
+      <option value="no">No</option>
+      <option value="si">Sí</option>
+    </select>
+
+    <h3>Subir documentos (solo PDF)</h3>
+    <div class="file-input">
+      <label>Constancia de Situación Fiscal</label>
+      <input type="file" name="constancia" accept="application/pdf">
+    </div>
+    <div class="file-input">
+      <label>Cédula Profesional</label>
+      <input type="file" name="cedula" accept="application/pdf">
+    </div>
+    <div class="file-input">
+      <label>Título Profesional</label>
+      <input type="file" name="titulo" accept="application/pdf">
+    </div>
+    <div class="file-input">
+      <label>CURP</label>
+      <input type="file" name="curp" accept="application/pdf">
+    </div>
+    <div class="file-input">
+      <label>Seguro Médico</label>
+      <input type="file" name="seguro" accept="application/pdf">
+    </div>
+    <div class="file-input">
+      <label>Comprobante de Domicilio</label>
+      <input type="file" name="domicilio" accept="application/pdf">
+    </div>
+
+    <button type="submit">Enviar Registro</button>
+  </form>
+
+  <script>
+    document.getElementById("registroForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const formData = new FormData(this);
+
+      // Simulación: mostrar datos en consola
+      console.log("Datos del formulario:");
+      for (let [key, value] of formData.entries()) {
+        console.log(key, value);
+      }
+
+      alert("Registro enviado (simulación). Los datos y archivos se pueden enviar al backend vía fetch().");
+    });
+  </script>
+</body>
+</html>

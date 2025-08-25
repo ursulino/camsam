@@ -1,0 +1,37 @@
+{
+    "_version": "1.12.0",
+    "sap.app": {
+        "id": "demo",
+        "type": "application",
+        "title": "Registro CAMSAM",
+        "applicationVersion": {
+            "version": "1.0.0"
+        },
+        "sourceTemplate": {
+            "id": "@sap/ux-app-migrator:freestyle",
+            "version": "1.18.5",
+            "toolsId": "ecfea9ea-8688-4671-bee4-ac889cedaa74"
+        }
+    },
+    "sap.ui": {
+        "technology": "UI5",
+        "deviceTypes": {
+            "desktop": true,
+            "tablet": true,
+            "phone": true
+        }
+    },
+    "sap.ui5": {
+        "rootView": {
+            "viewName": "demo.view.Registro",
+            "type": "XML",
+            "id": "registroView"
+        },
+        "dependencies": {
+            "minUI5Version": "1.120.0",
+            "libs": {
+                "sap.m": {}
+            }
+        }
+    }
+}
